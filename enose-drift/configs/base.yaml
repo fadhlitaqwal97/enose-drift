@@ -1,0 +1,15 @@
+random_seed: 1337
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+sensors:
+  - MQ3_A
+  - MQ3_B
+  - MQ2_A
+  - MQ2_B
+  - MQ135_A
+  - MQ135_B
+  - TGS2602
+  - DHT22_T
+  - DHT22_RH
